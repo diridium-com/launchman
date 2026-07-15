@@ -1,0 +1,21 @@
+
+	disabled services = {
+		"com.apple.screensharing" => enabled
+		"com.example.svc038" => enabled
+		"com.example.svc075" => enabled
+		"com.apple.CSCSupportd" => disabled
+		"com.apple.ftpd" => disabled
+		"com.apple.mdmclient.daemon.runatboot" => disabled
+		"com.openssh.sshd" => enabled
+		"com.example.svc044" => enabled
+		"com.example.svc024" => enabled
+		"com.apple.smbd" => enabled
+		"com.example.svc045" => enabled
+		"com.example.svc089" => enabled
+		"com.apple.bootpd" => disabled
+		"com.example.svc039" => enabled
+		"com.example.svc023" => enabled
+		"com.example.svc027" => enabled
+		"com.apple.ftp-proxy" => enabled
+		"com.example.svc059" => enabled
+	}

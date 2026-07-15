@@ -1,0 +1,25 @@
+
+	disabled services = {
+		"com.example.svc043" => enabled
+		"com.example.svc068" => enabled
+		"com.apple.ManagedClientAgent.enrollagent" => disabled
+		"com.example.svc077" => enabled
+		"com.example.svc072" => enabled
+		"com.apple.Siri.agent" => enabled
+		"com.example.svc049" => enabled
+		"com.example.svc069" => enabled
+		"com.example.svc021" => enabled
+		"com.example.svc040" => enabled
+		"com.example.svc053" => enabled
+		"com.apple.weather.menu" => enabled
+		"com.example.svc074" => enabled
+		"com.apple.FolderActionsDispatcher" => disabled
+		"com.example.svc079" => enabled
+		"com.example.svc078" => enabled
+		"com.apple.appleseed.seedusaged.postinstall" => disabled
+		"com.apple.ScriptMenuApp" => disabled
+		"com.example.svc003" => enabled
+		"com.example.svc054" => disabled
+		"com.example.svc081" => enabled
+		"com.example.svc033" => enabled
+	}

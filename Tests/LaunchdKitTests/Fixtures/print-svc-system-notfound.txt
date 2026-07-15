@@ -1,0 +1,2 @@
+Bad request.
+Could not find service "com.apple.mDNSResponder" in domain for system
